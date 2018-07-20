@@ -8,4 +8,4 @@
 |token|String|IIJ mioアクセストークン|
 |useMBOnly|Boolean|トークン残量表示でMB表示のみ行う|
 
-設定データ名，キーは string.xml(simple-mio/app/src/main/res/values/strings.xml) に記述．
+設定データ名，キーは simple-mio/app/src/main/res/values/strings.xml に記述．
