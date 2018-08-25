@@ -9,6 +9,7 @@
 |token|String|IIJ mioアクセストークン|
 |useMBOnly|Boolean|トークン残量表示でMB単位で表示する|
 |showPhoneNumber|Boolean|ナビゲーションドロワーに電話番号を表示する|
+|expandAllGroup|Boolean|ExpandableListViewのすべてのGroup（親要素）を展開する|
 |couponCache|String|取得した最新のクーポンステータス情報のJSON文字列|
 |packetLogCache|String|取得した最新のデータ利用量情報のJSON文字列|
 
