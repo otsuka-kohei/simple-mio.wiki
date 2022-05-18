@@ -22,7 +22,7 @@
 
 |キー|型|役割|
 |:-:|:-:|:-:|
-|hdxサービスコード（SIM固有）|String|ユーザがSIMに付けた名前|
+|hdzサービスコード（SIM固有）|String|ユーザがSIMに付けた名前|
 
 
 設定データ名，キーは simple-mio/app/src/main/res/values/strings.xml に記述．
